@@ -34,7 +34,7 @@ Retrieves a paginated list of sent messages with basic tracking information.
 using HeloEmail.Sdk;
 using HeloEmail.Sdk.Activity;
 
-var paginatedMessages = await helo.Activity.ListMessages(channelId: "550e8400-e29b-41d4-a716-446655440000", after: 10);
+var paginatedMessages = await helo.Activity.ListMessages(channelId: "550e8400-e29b-41d4-a716-446655440000", cursor: "test-cursor");
 ```
 
 ## RetrieveMessage

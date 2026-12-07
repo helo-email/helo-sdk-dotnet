@@ -45,6 +45,7 @@ namespace HeloEmail.Sdk.Activity
 
     public class MessageDetailsResponseEvent
     {
+        public string EventId { get; set; }
         public EventType EventType { get; set; }
         public DateTimeOffset Timestamp { get; set; }
         public List<string> Recipients { get; set; }

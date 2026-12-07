@@ -23,6 +23,7 @@ namespace HeloEmail.Sdk.Activity
         public Task<PaginatedEventsResponse> ListEvents(
             string channelId = null,
             string messageId = null,
+            string cursor = null,
             long? after = null,
             DateTimeOffset? startDate = null,
             DateTimeOffset? endDate = null,
@@ -37,6 +38,7 @@ namespace HeloEmail.Sdk.Activity
             {
                 ("channelId", channelId),
                 ("messageId", messageId),
+                ("cursor", cursor),
                 ("after", after?.ToString(CultureInfo.InvariantCulture)),
                 ("startDate", startDate?.ToString("O")),
                 ("endDate", endDate?.ToString("O")),
@@ -60,6 +62,7 @@ namespace HeloEmail.Sdk.Activity
         /// </summary>
         public Task<PaginatedMessagesResponse> ListMessages(
             string channelId = null,
+            string cursor = null,
             long? after = null,
             DateTimeOffset? startDate = null,
             DateTimeOffset? endDate = null,
@@ -73,6 +76,7 @@ namespace HeloEmail.Sdk.Activity
             var query = new List<(string, string)>
             {
                 ("channelId", channelId),
+                ("cursor", cursor),
                 ("after", after?.ToString(CultureInfo.InvariantCulture)),
                 ("startDate", startDate?.ToString("O")),
                 ("endDate", endDate?.ToString("O")),

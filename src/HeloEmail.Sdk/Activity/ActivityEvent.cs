@@ -5,6 +5,7 @@ namespace HeloEmail.Sdk.Activity
 {
     public class ActivityEvent
     {
+        public string EventId { get; set; }
         public string MessageId { get; set; }
         public string ChannelId { get; set; }
         public MailType MailType { get; set; }

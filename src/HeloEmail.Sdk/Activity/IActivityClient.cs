@@ -12,6 +12,7 @@ namespace HeloEmail.Sdk.Activity
         Task<PaginatedEventsResponse> ListEvents(
             string channelId = null,
             string messageId = null,
+            string cursor = null,
             long? after = null,
             DateTimeOffset? startDate = null,
             DateTimeOffset? endDate = null,
@@ -27,6 +28,7 @@ namespace HeloEmail.Sdk.Activity
         /// </summary>
         Task<PaginatedMessagesResponse> ListMessages(
             string channelId = null,
+            string cursor = null,
             long? after = null,
             DateTimeOffset? startDate = null,
             DateTimeOffset? endDate = null,
