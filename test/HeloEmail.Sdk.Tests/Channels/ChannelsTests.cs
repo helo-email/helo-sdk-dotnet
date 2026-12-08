@@ -33,6 +33,7 @@ public class ChannelsTests : BaseFixture
         {
             Name = "test-name",
             DeliveryType = DeliveryType.Live,
+            UnsubscribeMode = UnsubscribeMode.Helo,
         });
 
         Assert.NotNull(result);
@@ -61,6 +62,7 @@ public class ChannelsTests : BaseFixture
         {
             Name = "test-name",
             DeliveryType = DeliveryType.Live,
+            UnsubscribeMode = UnsubscribeMode.Helo,
         });
 
         Assert.NotNull(result);

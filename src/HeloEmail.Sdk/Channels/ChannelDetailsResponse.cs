@@ -25,5 +25,6 @@ namespace HeloEmail.Sdk.Channels
         /// </summary>
         public DateTimeOffset? UpdatedAt { get; set; }
         public ChannelTracking Tracking { get; set; }
+        public UnsubscribeMode? UnsubscribeMode { get; set; }
     }
 }

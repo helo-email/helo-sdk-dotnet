@@ -7,7 +7,7 @@ The examples below assume you have an `IHeloApiClient helo` — see the
 
 | Method | HTTP request | Description |
 | ------ | ------------ | ----------- |
-| [**ListEvents**](#listevents) | **GET** /activity/events | List activity events |
+| [**ListEvents**](#listevents) | **GET** /activity/events | List events |
 | [**ListMessages**](#listmessages) | **GET** /activity/messages | List messages |
 | [**RetrieveMessage**](#retrievemessage) | **GET** /activity/messages/{id} | Retrieve message details |
 

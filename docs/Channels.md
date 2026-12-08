@@ -40,6 +40,7 @@ var channelDetails = await helo.Channels.Create(new CreateChannelRequest
 {
     Name = "test-name",
     DeliveryType = DeliveryType.Live,
+    UnsubscribeMode = UnsubscribeMode.Helo,
 });
 ```
 
@@ -69,6 +70,7 @@ var channelDetails = await helo.Channels.Update("550e8400-e29b-41d4-a716-4466554
 {
     Name = "test-name",
     DeliveryType = DeliveryType.Live,
+    UnsubscribeMode = UnsubscribeMode.Helo,
 });
 ```
 

@@ -8,5 +8,10 @@ namespace HeloEmail.Sdk.Channels
         public string Name { get; set; }
         public DeliveryType DeliveryType { get; set; }
         public CreateChannelTracking Tracking { get; set; }
+
+        /// <summary>
+        /// Defaults to `helo`.
+        /// </summary>
+        public UnsubscribeMode? UnsubscribeMode { get; set; }
     }
 }

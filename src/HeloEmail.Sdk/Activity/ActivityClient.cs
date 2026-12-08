@@ -18,7 +18,7 @@ namespace HeloEmail.Sdk.Activity
         }
 
         /// <summary>
-        /// List activity events
+        /// List events
         /// </summary>
         public Task<PaginatedEventsResponse> ListEvents(
             string channelId = null,
