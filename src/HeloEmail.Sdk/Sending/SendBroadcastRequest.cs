@@ -81,6 +81,7 @@ namespace HeloEmail.Sdk.Sending
         /// Default template variables applied to every message. Message-level `data` values override these defaults.
         /// </summary>
         public object Data { get; set; }
+        public TemplateMode? Mode { get; set; }
     }
 
     /// <summary>

@@ -42,6 +42,7 @@ namespace HeloEmail.Sdk.Sending
         /// Model used for template placeholder replacement
         /// </summary>
         public object Data { get; set; }
+        public TemplateMode? Mode { get; set; }
     }
 
     public class SendMessageRequestTracking

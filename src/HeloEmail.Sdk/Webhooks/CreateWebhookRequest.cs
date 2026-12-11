@@ -23,7 +23,7 @@ namespace HeloEmail.Sdk.Webhooks
         public string ChannelId { get; set; }
 
         /// <summary>
-        /// Custom headers to include in each webhook request. Each header name is prefixed with X-Customer-.
+        /// Custom headers to include in each webhook request. Up to 10, with unique names.
         /// </summary>
         public List<WebhookHeader> AdditionalHeaders { get; set; }
 

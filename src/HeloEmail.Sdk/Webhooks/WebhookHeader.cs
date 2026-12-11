@@ -6,12 +6,12 @@ namespace HeloEmail.Sdk.Webhooks
     public class WebhookHeader
     {
         /// <summary>
-        /// Header name, without the X-Customer- prefix.
+        /// Header name. Must start with X-Customer- (e.g. X-Customer-Id), and can't exceed 100 characters.
         /// </summary>
         public string Name { get; set; }
 
         /// <summary>
-        /// Header value.
+        /// Header value. Can't exceed 4,000 characters.
         /// </summary>
         public string Value { get; set; }
     }

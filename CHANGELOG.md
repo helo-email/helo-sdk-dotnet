@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.0
+
+- Added `Mode` to `SendMessageRequestTemplate` and `SendBroadcastRequestTemplate`, taking a
+  `TemplateMode`: `Liquid` (the default) renders full Liquid, `Simple` only replaces `{{ key }}` with
+  values from `Data`, and `None` sends the content as written.
+
 ## 2.1.0
 
 - Added `unsubscribeMode` to channels.

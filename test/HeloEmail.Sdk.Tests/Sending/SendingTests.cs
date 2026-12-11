@@ -124,6 +124,7 @@ public class SendingTests : BaseFixture
                 Html = "<html><body><h1>Hi {{name}}.</h1><p>This is a broadcast, delivered with <3 by Helo.</p></body></html>",
                 Text = "Hi {{name}}. This is a broadcast, delivered with <3 by Helo.",
                 InlineStyles = true,
+                Mode = TemplateMode.Liquid,
             },
             Tags = ["test-tag"],
             Messages = [
@@ -158,6 +159,7 @@ public class SendingTests : BaseFixture
                 Html = "<html><body><h1>Hi {{name}}.</h1><p>This is a broadcast, delivered with <3 by Helo.</p></body></html>",
                 Text = "Hi {{name}}. This is a broadcast, delivered with <3 by Helo.",
                 InlineStyles = true,
+                Mode = TemplateMode.Liquid,
             },
             Tags = ["test-tag"],
             Messages = [
